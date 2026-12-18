@@ -32,7 +32,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="meta">App: MobLife &nbsp;|&nbsp; Last updated: December 16, 2026 &nbsp;|&nbsp; Contact: <a href="mailto:mobflow.dev@gmail.com">mobflow.dev@gmail.com</a></p>
+<p class="meta">App: MobLife &nbsp;|&nbsp; Last updated: December 17, 2026 &nbsp;|&nbsp; Contact: <a href="mailto:mobflow.dev@gmail.com">mobflow.dev@gmail.com</a></p>
 
 <p>MobLife ("we", "our", or "the app") is committed to protecting your privacy. This policy explains what data we collect, how we use it, and what your rights are.</p>
 
@@ -40,44 +40,58 @@
 <p>MobLife is an independent app developed by Aathraey. Contact: <a href="mailto:mobflow.dev@gmail.com">mobflow.dev@gmail.com</a>.</p>
 
 <h2>2. What Data We Collect</h2>
-<p><strong>None.</strong> Your habit logs and game progress (XP, level, Mobs, quests, boss progress) are stored on your phone. The app does not send them to us. If your phone's backup is on, Android may also keep an encrypted copy in your own Google account (see section 5).</p>
-<p><strong>We do not collect:</strong> your name, email address, phone number, location, contacts, photos, payment information, or any health data.</p>
+<p><strong>If you don't sign in: none.</strong> Your habit logs and game progress (XP, level, Mobs, quests, boss progress) are stored on your phone. The app does not send them to us. If your phone's backup is on, Android may also keep an encrypted copy in your own Google account (see section 6).</p>
+<p><strong>If you sign in with Google:</strong> signing in is optional. When you sign in, we store:</p>
+<ul>
+  <li><strong>Your account:</strong> your Google account's email address and a user ID that Firebase makes for you. Firebase also keeps the name and profile photo link that Google sends. The app does not use them.</li>
+  <li><strong>Your save:</strong> XP, level, Mobs, eggs, your habits and their daily logs, quests, bosses, and the trainer you picked.</li>
+</ul>
+<p>We use this only to sign you in and keep your save the same on every Android phone where you sign in. When the app talks to Firebase, Google's servers also see your phone's IP address. Firebase uses it to protect sign-in from abuse.</p>
+<p><strong>We do not collect:</strong> your phone number, location, contacts, photos, payment information, or medical data. There are no ads and no analytics. We never sell your data or share it with anyone.</p>
 
-<h2>3. Older Versions and Cloud Copies</h2>
-<p>Versions up to 2.0.0 also saved a copy of your progress in Firebase (Google Cloud), linked to a random anonymous ID with no name or email. When you update, the app deletes that copy and the anonymous ID once, then never contacts Firebase again. If you are offline, it tries again the next time you open the app.</p>
+<h2>3. Accounts and Sync</h2>
+<p>You don't need an account. Without one, the whole game works offline, the same as always.</p>
+<p>If you sign in, your save is copied to your account and kept in sync on your Android phones. It syncs by itself when you're online. If you're offline, you keep playing and it syncs later. If two phones change things while offline, the app combines them so you don't lose progress.</p>
+<p>Your account and save are stored with Google Firebase (Firebase Authentication and Cloud Firestore). Google runs it for us, in a Firebase project that belongs to the developer. Your data is encrypted while it travels (HTTPS). Server rules let only you read or change your own save.</p>
+<p>You can sign out at any time. Your progress stays on your phone. You can also delete your account at any time (see section 9).</p>
 
-<h2>4. Third-Party Services</h2>
+<h2>4. Older Versions and Cloud Copies</h2>
+<p>Versions up to 2.0.0 also saved a copy of your progress in Firebase (Google Cloud), linked to a random anonymous ID with no name or email. When you update, the app deletes that copy and the anonymous ID once. If you are offline, it tries again the next time you open the app. That old copy is separate from the Google sign-in in section 3.</p>
+
+<h2>5. Third-Party Services</h2>
 <table>
   <thead>
     <tr><th>Service</th><th>Purpose</th><th>Privacy Policy</th></tr>
   </thead>
   <tbody>
-    <tr><td>Firebase (Google)</td><td>Only used to delete a cloud copy left by an older version</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+    <tr><td>Firebase and Google sign-in (Google)</td><td>Only if you sign in: your account and the synced copy of your save. Also used to delete a cloud copy left by an older version</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
     <tr><td>Bundled assets</td><td>Creature sprites are bundled locally. No external image requests</td><td>n/a</td></tr>
   </tbody>
 </table>
 
-<h2>5. Backups</h2>
-<p>System → Export creates a backup file and opens your phone's share sheet. Where that file goes is your choice, and we never see it.</p>
-<p>Your phone can also back up MobLife by itself. If backup is on in your phone's settings and your phone has a screen lock, Android saves an encrypted copy of your progress to your own Google account, about once a day. It puts that copy back when you reinstall MobLife or set up a new phone. We can't see it. You can turn it off in your phone's backup settings.</p>
+<h2>6. Backups</h2>
+<p>Export in the You tab creates a backup file and opens your phone's share sheet. Where that file goes is your choice, and we never see it.</p>
+<p>Your phone can also back up MobLife by itself. If backup is on in your phone's settings and your phone has a screen lock, Android saves an encrypted copy of your progress to your own Google account, about once a day. It puts that copy back when you reinstall MobLife or set up a new phone. We can't see it. You can turn it off in your phone's backup settings. This works whether or not you sign in.</p>
 
-<h2>6. Children's Privacy</h2>
+<h2>7. Children's Privacy</h2>
 <p>MobLife is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has used the app and data has been stored, contact us at <a href="mailto:mobflow.dev@gmail.com">mobflow.dev@gmail.com</a> and we will delete it promptly.</p>
 
-<h2>7. Your Rights</h2>
-<p>You can delete all of your data at any time with the factory reset inside the app (System tab → Factory Reset), or by uninstalling the app. See <a href="#delete-account">Delete Your Account and Data</a> below.</p>
+<h2>8. Your Rights</h2>
+<p>You can delete your data at any time. See <a href="#delete-account">Delete Your Account and Data</a> below.</p>
 
-<h2 id="delete-account">8. Delete Your Account and Data</h2>
+<h2 id="delete-account">9. Delete Your Account and Data</h2>
 <ol>
-  <li><strong>In the app:</strong> open the System tab and tap Factory Reset. This deletes everything on your phone, and any cloud copy an older version left, right away. Your phone's own backup is replaced the next time it runs, usually within a day. Until then, reinstalling MobLife can bring your old progress back.</li>
-  <li><strong>Without the app:</strong> uninstalling deletes everything on your phone. If your phone's backup is on, the copy in your Google account stays, so a reinstall can bring it back. You can delete it in your phone's backup settings. If you used an older version and want its cloud copy gone without updating, email <a href="mailto:mobflow.dev@gmail.com?subject=Delete%20my%20MobLife%20data">mobflow.dev@gmail.com</a> with the subject "Delete my MobLife data." Include your old sync ID if you saved it. We will delete the matching cloud data and anonymous ID within 30 days and reply to confirm.</li>
+  <li><strong>Delete your account in the app:</strong> open the You tab, scroll to Account and tap Delete account. This deletes your account and its synced save right away. The progress on your phone stays unless you also use Factory reset.</li>
+  <li><strong>Delete your account without the app:</strong> email <a href="mailto:mobflow.dev@gmail.com?subject=Delete%20my%20MobLife%20account">mobflow.dev@gmail.com</a> with the subject "Delete my MobLife account." Send it from the Google account you signed in with. If you can't, tell us that address and we'll email it to confirm before we delete anything. We will delete your account and synced save within 30 days and reply to confirm. More on the <a href="delete-account.html">account deletion page</a>.</li>
+  <li><strong>Delete what's on your phone:</strong> open the You tab and tap Factory reset. This deletes everything on your phone, and any cloud copy an older version left, right away. To delete your account too, use Delete account. Your phone's own backup is replaced the next time it runs, usually within a day. Until then, reinstalling MobLife can bring your old progress back. Uninstalling also deletes everything on your phone. If your phone's backup is on, the copy in your Google account stays, so a reinstall can bring it back. You can delete it in your phone's backup settings.</li>
+  <li><strong>Old cloud copy from versions up to 2.0.0:</strong> if you want it gone without updating, email <a href="mailto:mobflow.dev@gmail.com?subject=Delete%20my%20MobLife%20data">mobflow.dev@gmail.com</a> with the subject "Delete my MobLife data." Include your old sync ID if you saved it. We will delete the matching cloud data and anonymous ID within 30 days and reply to confirm.</li>
 </ol>
-<p>What gets deleted: your habit logs and game state (XP, level, Mobs, quests, and boss progress), plus the anonymous ID if an older version created one. We do not keep a copy after deletion.</p>
+<p>What gets deleted: your account (email address, user ID, and the name and photo link Google sent), your synced save (XP, level, Mobs, eggs, habits and daily logs, quests, bosses, and trainer), and the anonymous ID if an older version created one. We do not keep a copy after deletion.</p>
 
-<h2>9. Changes to This Policy</h2>
+<h2>10. Changes to This Policy</h2>
 <p>We may update this policy from time to time. The "Last updated" date at the top of this page will reflect any changes. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
 
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p>Questions? Email: <a href="mailto:mobflow.dev@gmail.com">mobflow.dev@gmail.com</a></p>
 
 </body>
